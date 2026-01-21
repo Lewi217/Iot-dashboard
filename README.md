@@ -6,12 +6,12 @@
 ### Group Members
 The development and maintenance of this project are managed by the following team members:
 
-* **Lewis Wanjohi**
-* **Ephy Mucira**
-* **Victor Chege**
-* **Dickson Muraguri**
-* **Rebecca Okoko**
-* **Kindness Ebenezar**
+* **Lewis Wanjohi**-CT203/113785/23
+* **Ephy Mucira**-CT203/113808/23
+* **Victor Chege**-CT203/113798/23
+* **Dickson Muraguri**-CT203/113794/23
+* **Rebecca Okoko**-CT203/113812/23
+* **Kindness Ebenezar**-CT203/113837/23
 
 ---
 
